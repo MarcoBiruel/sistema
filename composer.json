@@ -1,0 +1,11 @@
+{
+    "name": "temnoticias/sistema",
+    "type": "project",
+    "authors": [
+        {
+            "name": "biruel",
+            "email": "marcobiruel@gmail.com"
+        }
+    ],
+    "require": {}
+}
